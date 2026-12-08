@@ -1,0 +1,5 @@
+print("Welcome to the brand name generator!")
+#print("your brand name could be", input("where did you born"),input("whats your pet name"))
+city = input("What city did you grow up?\n")
+pet_name = input("What is your favorite pet?\n")
+print("Your brand name could be: " + city + pet_name)
