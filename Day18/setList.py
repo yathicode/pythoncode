@@ -27,3 +27,16 @@ print(set_sorted)
 print(f"max value is :", set_sorted[-1])
 # print(f"min value is :", min(set_new))
 print(f"min value is :", set_sorted[0])
+
+#convert a list to set - to remove duplicates
+
+list_b = [34,56,23,45,45,23,34]
+set_b = set(list_b)
+
+print(set_b)
+for i in range (1,5):
+    set_b.add(i)
+print(set_b)
+
+list_b_modified = list (set_b)
+print(list_b_modified)
